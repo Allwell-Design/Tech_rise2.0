@@ -1,0 +1,79 @@
+# """y = 10
+# x = 5
+# z = (y+x)
+# print(z)
+
+# #CONDITIONAL CONTROL STRUCTURES(Sequence Structure)
+# y = 3
+# x = 5
+# if y <= 2:
+#     print(x+y)
+# else:
+#     print(x*y)"""
+"""
+int1 = int(input("Enter a number: "))
+if 10 <= int1 <=20:
+    print("You won a car!")
+else:
+    print("Try again!")
+
+int1 = int(input("Enter a number: "))
+if 20 >= int1 >=10:
+    print("You won a car!")
+elif 40 <= int1 <= 50:
+    print("You won as well")
+else: 
+    print("Try again!")
+
+# ITERATIVE (REPETITIVE OR LOOPING) CONTROL STRUCTURES
+x = range(5)
+for n in x:
+    print(n)
+
+fruits = ["Apple", "Banana", "Orange", "Cashew", "Guava"]
+for fruit in fruits:
+    print(f"I like {fruit}\n ")
+
+fruits = ["Apple", "Banana", "Orange", "Cashew", "Guava"]
+for fruit in fruits:
+    print(f"I like {fruit} ")
+
+dict1 = {"name": "Obi", "age": 20, "class": "Junior", "subject": "Maths", "scores": [34, 45,67,80]}
+for n in dict1:
+    print(n) # ____ to display only the keys
+
+dict1 = {"name": "Obi", "age": 20, "class": "Junior", "subject": "Maths", "scores": [34, 45,67,80]}
+for n in dict1.values():
+    print(n) #to display only the values
+
+#MULTIPLICATION TABLE OF FOUR LOOPS FROM RANGE 1-13
+row = 5 
+for i in range(row+1):
+    for j in range(i):
+        print("*", end = " ")
+    print() 
+
+
+row = 5
+for i in range(5):
+    print(i)
+
+row = 5
+for i in range(5):
+    print(i, end = " ")
+
+count = 0
+while count <=5:
+    print("God is good") # this will continue the loop till infinity provided the count remains 0
+
+count = 0
+while count <=5:
+    print("God is good")
+    count += 3 # because of the update added called the increment assignement(+=), it stops once the count is up to 5
+"""
+
+    
+
+
+        
+

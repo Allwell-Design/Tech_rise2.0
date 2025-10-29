@@ -1,0 +1,1 @@
+My Data Engineering Techrise2.0 program journey in 2025.
